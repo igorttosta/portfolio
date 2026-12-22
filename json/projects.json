@@ -1,5 +1,27 @@
 [
     {
+        "name": "Mini-mall",
+        "category": "Fullstack",
+        "headerImg": "/assets/image/mini-mall.jpg",
+        "description": "Caixa (PDV) e gestão para pequenos comércios: vendas por peso ou unidade, estoque, fiado, entregas e relatórios. Vende sem internet, roda em um instalador Windows que se atualiza sozinho e tem licença assinada, renovada por um app Android próprio.",
+        "techs": [
+            "NestJS",
+            "Next.js",
+            "TypeScript",
+            "PostgreSQL",
+            "Prisma",
+            "Electron",
+            "React Native"
+        ],
+        "headerLinks": {
+            "link": {
+                "privateSource": true,
+                "url": "https://github.com/igorttosta",
+                "icon": "SiPrivateinternetaccess"
+            }
+        }
+    },
+    {
         "name": "Clínica Vet",
         "category": "Fullstack",
         "headerImg": "/assets/image/clinica-vet.jpg",
@@ -62,6 +84,25 @@
                 "url": "https://site-presente-rust.vercel.app",
                 "icon": "IoLogoVercel",
                 "label": "Ver demonstração"
+            }
+        }
+    },
+    {
+        "name": "Central de Jogos",
+        "category": "Mobile",
+        "headerImg": "/assets/image/central-de-jogos.jpg",
+        "description": "App Android com seis jogos de festa para jogar com um celular só, passando de mão em mão. Funciona offline e se atualiza pelo próprio app.",
+        "techs": [
+            "JavaScript",
+            "Capacitor",
+            "Android",
+            "GitHub Actions"
+        ],
+        "headerLinks": {
+            "link": {
+                "privateSource": false,
+                "url": "https://github.com/igorttosta/central-de-jogos",
+                "icon": "BsGithub"
             }
         }
     },
