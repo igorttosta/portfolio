@@ -2,7 +2,7 @@
 
 Meu portfólio pessoal: apresentação, experiências profissionais e projetos, com tema claro e escuro.
 
-🔗 **[Acessar o portfólio](https://portfolio-orpin-kappa-64.vercel.app)**
+🔗 **[Acessar o portfólio](https://itm-portfolio.vercel.app)**
 
 ## Funcionalidades
 
